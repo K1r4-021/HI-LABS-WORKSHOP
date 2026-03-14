@@ -1,0 +1,32 @@
+{
+  "file_name": "786W17536_J730-120682_20241219.json",
+  "entity_type_error_rate": {
+    "MEDICINE": 0.0,
+    "PROBLEM": 0.0,
+    "PROCEDURE": 0.03139013452914798,
+    "TEST": 0.0,
+    "VITAL_NAME": 0.11320754716981132,
+    "IMMUNIZATION": 0.0,
+    "MEDICAL_DEVICE": 0.0,
+    "MENTAL_STATUS": 0.0,
+    "SDOH": 0.0,
+    "SOCIAL_HISTORY": 0.0
+  },
+  "assertion_error_rate": {
+    "POSITIVE": 0.5168350168350169,
+    "NEGATIVE": 0.3238095238095238,
+    "UNCERTAIN": 0.0
+  },
+  "temporality_error_rate": {
+    "CURRENT": 0.2827868852459016,
+    "CLINICAL_HISTORY": 0.14583333333333334,
+    "UPCOMING": 0.0,
+    "UNCERTAIN": 0.0
+  },
+  "subject_error_rate": {
+    "PATIENT": 0.04788732394366197,
+    "FAMILY_MEMBER": 0.0
+  },
+  "event_date_accuracy": 0.15151515151515152,
+  "attribute_completeness": 0.15151515151515152
+}
